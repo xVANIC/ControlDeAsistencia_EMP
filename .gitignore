@@ -1,0 +1,6 @@
+app/__pycache__/__main__.cpython-313.pyc
+src/__pycache__/__init__.cpython-313.pyc
+src/__pycache__/sistema_asistencia.cpython-313.pyc
+tests/__pycache__/__init__.cpython-313.pyc
+tests/__pycache__/test_sistema_asistencia.cpython-313.pyc
+asistencia_prod.db
